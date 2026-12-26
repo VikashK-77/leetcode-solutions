@@ -8,12 +8,14 @@ My LeetCode solutions in Java, synced automatically using LeetHub
 | ------- | ------- |
 | [0018-4sum](https://github.com/VikashK-77/leetcode-solutions/tree/main/0018-4sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/VikashK-77/leetcode-solutions/tree/main/0042-trapping-rain-water/) | Hard |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/VikashK-77/leetcode-solutions/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0922-sort-array-by-parity-ii](https://github.com/VikashK-77/leetcode-solutions/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0018-4sum](https://github.com/VikashK-77/leetcode-solutions/tree/main/0018-4sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/VikashK-77/leetcode-solutions/tree/main/0042-trapping-rain-water/) | Hard |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/VikashK-77/leetcode-solutions/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0922-sort-array-by-parity-ii](https://github.com/VikashK-77/leetcode-solutions/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
